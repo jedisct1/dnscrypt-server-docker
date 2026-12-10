@@ -14,7 +14,7 @@ RUN apt-get update && apt-get -qy dist-upgrade && apt-get -qy clean && \
 RUN update-ca-certificates 2> /dev/null || true
 
 ENV UNBOUND_GIT_URL="https://github.com/NLnetLabs/unbound.git"
-ENV UNBOUND_GIT_REVISION="13b6717f1716810523ffb60f971a6c9c5e8ce127"
+ENV UNBOUND_GIT_REVISION="23ce5c3b5d2e28160abe81a5cb9cc2741ca4f5f6"
 
 WORKDIR /tmp
 
